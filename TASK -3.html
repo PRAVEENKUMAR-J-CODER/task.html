@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modern SaaS Homepage</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Animation -->
+  <style>
+    .fade-up {
+      animation: fadeUp 1s ease-in-out forwards;
+    }
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-8 py-4 bg-white shadow">
+  <h1 class="text-2xl font-bold text-indigo-600">SaaSify</h1>
+  <div class="space-x-6">
+    <a href="#" class="hover:text-indigo-600">Features</a>
+    <a href="#" class="hover:text-indigo-600">Pricing</a>
+    <a href="#" class="hover:text-indigo-600">Contact</a>
+    <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">
+      Get Started
+    </button>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="text-center py-24 bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+  <h2 class="text-5xl font-bold fade-up">Grow Your Business Faster</h2>
+  <p class="mt-6 text-lg fade-up">
+    Powerful SaaS platform to manage, scale, and automate your workflow.
+  </p>
+  <div class="mt-8">
+    <button class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold hover:scale-105 transition">
+      Start Free Trial
+    </button>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-20 px-10 max-w-7xl mx-auto">
+  <h3 class="text-3xl font-bold text-center mb-12">Why Choose Us?</h3>
+
+  <div class="grid md:grid-cols-3 gap-10">
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition fade-up">
+      <h4 class="text-xl font-semibold mb-3">🚀 Fast Performance</h4>
+      <p>Optimized cloud infrastructure for lightning-fast speed.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition fade-up">
+      <h4 class="text-xl font-semibold mb-3">🔒 Secure Data</h4>
+      <p>Enterprise-grade security with encrypted storage.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition fade-up">
+      <h4 class="text-xl font-semibold mb-3">📊 Smart Analytics</h4>
+      <p>Real-time insights to help you make better decisions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="bg-gray-100 py-20">
+  <h3 class="text-3xl font-bold text-center mb-12">Simple Pricing</h3>
+
+  <div class="flex flex-col md:flex-row justify-center gap-8 px-10">
+    
+    <div class="bg-white p-8 rounded-xl shadow text-center w-80">
+      <h4 class="text-xl font-bold mb-4">Starter</h4>
+      <p class="text-4xl font-bold mb-4">₹0</p>
+      <p class="mb-6">Basic Features</p>
+      <button class="bg-indigo-600 text-white px-5 py-2 rounded-lg">Choose</button>
+    </div>
+
+    <div class="bg-indigo-600 text-white p-8 rounded-xl shadow-xl text-center w-80 scale-105">
+      <h4 class="text-xl font-bold mb-4">Pro</h4>
+      <p class="text-4xl font-bold mb-4">₹999</p>
+      <p class="mb-6">Advanced Tools</p>
+      <button class="bg-white text-indigo-600 px-5 py-2 rounded-lg">Choose</button>
+    </div>
+
+    <div class="bg-white p-8 rounded-xl shadow text-center w-80">
+      <h4 class="text-xl font-bold mb-4">Enterprise</h4>
+      <p class="text-4xl font-bold mb-4">₹1999</p>
+      <p class="mb-6">All Features</p>
+      <button class="bg-indigo-600 text-white px-5 py-2 rounded-lg">Choose</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 text-center bg-indigo-700 text-white">
+  <h3 class="text-4xl font-bold mb-6">Ready to Get Started?</h3>
+  <button class="bg-white text-indigo-700 px-8 py-3 rounded-lg font-semibold hover:scale-105 transition">
+    Create Account
+  </button>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-300 text-center py-6">
+  © 2026 SaaSify. All rights reserved.
+</footer>
+
+</body>
+</html>

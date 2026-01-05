@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Social Media Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+<!-- CHAT CONTAINER -->
+<div class="w-full max-w-md bg-white rounded-2xl shadow-lg overflow-hidden">
+
+  <!-- HEADER -->
+  <div class="flex items-center gap-3 p-4 bg-indigo-600 text-white">
+    <div class="w-10 h-10 rounded-full bg-white text-indigo-600 flex items-center justify-center font-bold">
+      P
+    </div>
+    <div>
+      <h2 class="font-semibold">PRAVEEN</h2>
+      <p class="text-xs text-green-300">● Online</p>
+    </div>
+  </div>
+
+  <!-- CHAT BODY -->
+  <div class="p-4 space-y-4 h-96 overflow-y-auto bg-gray-50">
+
+    <!-- Incoming Message -->
+    <div class="flex items-start gap-2">
+      <div class="bg-gray-200 p-3 rounded-xl max-w-xs">
+        Hi! How are you?
+      </div>
+    </div>
+
+    <!-- Outgoing Message -->
+    <div class="flex justify-end">
+      <div class="bg-indigo-600 text-white p-3 rounded-xl max-w-xs">
+        I'm good 😊 How about you?
+      </div>
+    </div>
+
+    <!-- Incoming -->
+    <div class="flex items-start gap-2">
+      <div class="bg-gray-200 p-3 rounded-xl max-w-xs">
+        Doing great! Are you free today?
+      </div>
+    </div>
+
+    <!-- Outgoing -->
+    <div class="flex justify-end">
+      <div class="bg-indigo-600 text-white p-3 rounded-xl max-w-xs">
+        Yes, let's catch up 👍
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INPUT -->
+  <div class="p-4 flex items-center gap-2 border-t">
+    <input 
+      type="text" 
+      placeholder="Type a message..."
+      class="flex-1 border rounded-full px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+    />
+    <button class="bg-indigo-600 text-white px-4 py-2 rounded-full hover:bg-indigo-700">
+      Send
+    </button>
+  </div>
+
+</div>
+
+</body>
+</html>
